@@ -9,6 +9,7 @@ from ollama import ResponseError
 from config import SETTINGS, Settings
 
 from .chunking import split_text
+from .health import check_setup
 from .loader import load_documents
 from .store import Chunk, Hit, VectorStore
 
@@ -37,6 +38,10 @@ class RagPipeline:
         self.s = settings
         self.store = VectorStore(settings)
         self.llm = self.store.ollama
+
+    def check(self, chat_model: str | None = None) -> list[str]:
+        """Probleme mit Ollama oder fehlenden Modellen (leere Liste = alles bereit)."""
+        return check_setup(self.llm, [self.s.embed_model, chat_model or self.s.chat_model])
 
     # ---------- Einlesen ----------
     def ingest(self, reset: bool = True) -> dict:

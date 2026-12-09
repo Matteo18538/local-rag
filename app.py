@@ -15,6 +15,11 @@ def get_pipeline() -> RagPipeline:
 
 rag = get_pipeline()
 
+if problems := rag.check():
+    st.error("**Die Anwendung kann nicht starten:**\n\n" + "\n".join(f"- {p}" for p in problems))
+    st.button("Erneut prüfen")
+    st.stop()
+
 with st.sidebar:
     st.header("Einstellungen")
     models = rag.available_models() or [SETTINGS.chat_model]

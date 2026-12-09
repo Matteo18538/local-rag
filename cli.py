@@ -22,6 +22,11 @@ def main() -> None:
     args = parser.parse_args()
 
     rag = RagPipeline()
+    problems = rag.check(getattr(args, "model", None))
+    if problems:
+        print("Kann nicht starten:\n- " + "\n- ".join(problems), file=sys.stderr)
+        sys.exit(1)
+
     if args.cmd == "ingest":
         info = rag.ingest()
         print(f"{info['dateien']} Dateien, {info['chunks']} Chunks eingelesen ({info['sekunden']} s).")
