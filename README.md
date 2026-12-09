@@ -13,7 +13,8 @@ ohne dass Daten den Rechner verlassen**.
  Dokumente (PDF/MD/TXT)
         │  loader.py
         ▼
- Chunking (Absätze → Sätze, 800 Zeichen, 150 Überlappung)   chunking.py
+ Chunking (Überschriften → Absätze → Sätze, 800 Zeichen,     chunking.py
+           150 Überlappung ab Satzanfang, Abschnittspfad als Präfix)
         │
         ▼
  Embeddings: bge-m3 (Ollama) ──► ChromaDB (persistent)       store.py
@@ -93,8 +94,8 @@ pip install -r requirements-dev.txt
 pytest
 ```
 
-Die Unit-Tests prüfen Chunking (keine verlorenen Inhalte, Überlappung, Größengrenzen), das Einlesen
-und den Prompt-Aufbau. Sie laufen ohne Ollama. Die inhaltliche Qualität der Antworten misst der
+Die Unit-Tests prüfen Chunking (keine verlorenen Inhalte, Überlappung, Größengrenzen, Überschriften),
+das Einlesen, den Prompt-Aufbau und die Startprüfung. Sie laufen ohne Ollama. Die inhaltliche Qualität der Antworten misst der
 Benchmark (siehe unten).
 
 ## Projektstruktur
@@ -105,11 +106,14 @@ rag/loader.py        PDF/MD/TXT einlesen
 rag/chunking.py      Text in überlappende Abschnitte zerlegen
 rag/store.py         ChromaDB + Embeddings über Ollama
 rag/pipeline.py      Suche, Prompt, Antwortgenerierung
+rag/health.py        Startprüfung: Ollama erreichbar, Modelle installiert?
 cli.py               Kommandozeile
 app.py               Streamlit-Oberfläche
 bench/               Testfragen und Modellvergleich
 tests/               Unit-Tests
 ```
+
+Änderungen pro Version: siehe [CHANGELOG.md](CHANGELOG.md).
 
 ## Modellvergleich
 
