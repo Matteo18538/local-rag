@@ -1,0 +1,58 @@
+[
+  {
+    "frage": "Wie viele Urlaubstage haben Vollzeitbeschäftigte pro Jahr?",
+    "beantwortbar": true,
+    "quelle": "mitarbeiterhandbuch.md",
+    "stichworte": ["30"]
+  },
+  {
+    "frage": "Bis wann muss Resturlaub genommen werden?",
+    "beantwortbar": true,
+    "quelle": "mitarbeiterhandbuch.md",
+    "stichworte": ["31. März"]
+  },
+  {
+    "frage": "An wie vielen Tagen pro Woche darf ich im Homeoffice arbeiten?",
+    "beantwortbar": true,
+    "quelle": "mitarbeiterhandbuch.md",
+    "stichworte": ["drei"]
+  },
+  {
+    "frage": "Wie lang muss ein Passwort mindestens sein?",
+    "beantwortbar": true,
+    "quelle": "it-richtlinien.md",
+    "stichworte": ["14"]
+  },
+  {
+    "frage": "Was muss ich tun, wenn mein Dienstlaptop gestohlen wurde?",
+    "beantwortbar": true,
+    "quelle": "it-richtlinien.md",
+    "stichworte": ["IT-Service", "Polizei"]
+  },
+  {
+    "frage": "Wie hoch ist die Verpflegungspauschale bei einer Dienstreise über 8 Stunden?",
+    "beantwortbar": true,
+    "quelle": "reisekosten.md",
+    "stichworte": ["14"]
+  },
+  {
+    "frage": "Welche Wagenklasse darf ich bei Bahnreisen buchen?",
+    "beantwortbar": true,
+    "quelle": "reisekosten.md",
+    "stichworte": ["2. Klasse", "4 Stunden"]
+  },
+  {
+    "frage": "Wie viel Kilometergeld gibt es für Fahrten mit dem Privat-Pkw?",
+    "beantwortbar": true,
+    "quelle": "reisekosten.md",
+    "stichworte": ["0,30"]
+  },
+  {
+    "frage": "Gibt es einen Firmenwagen für Teamleiter?",
+    "beantwortbar": false
+  },
+  {
+    "frage": "Wie hoch ist das Weihnachtsgeld?",
+    "beantwortbar": false
+  }
+]

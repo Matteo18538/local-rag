@@ -1,0 +1,13 @@
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Vektordatenbank (wird aus den Dokumenten neu erzeugt)
+data/chroma/
+
+# Eigene Dokumente nicht veröffentlichen – nur die fiktiven Beispiele
+data/docs/*
+!data/docs/mitarbeiterhandbuch.md
+!data/docs/it-richtlinien.md
+!data/docs/reisekosten.md

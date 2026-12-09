@@ -1,0 +1,9 @@
+[project]
+name = "lokales-rag"
+version = "0.1.0"
+description = "Lokale RAG-Anwendung mit Ollama, ChromaDB und Streamlit"
+requires-python = ">=3.11"
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]
